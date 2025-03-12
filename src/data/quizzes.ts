@@ -158,7 +158,7 @@ const quizzes: Quiz[] = [
     id: 'history-world-war',
     title: 'World War II History',
     description: 'Explore the major events, figures, and impacts of the Second World War.',
-    image: 'https://images.unsplash.com/photo-1597074866212-b4b8383e8cfa?q=80&w=2940&auto=format&fit=crop',
+    image: 'https://images.unsplash.com/photo-1597074866212-b4b8383e87d4?q=80&w=2940&auto=format&fit=crop',
     difficulty: 'expert',
     timeLimit: 450,
     tags: ['History', 'War', 'Politics'],
@@ -354,7 +354,6 @@ const quizzes: Quiz[] = [
     description: 'Test your knowledge of countries, capitals, and geographical features.',
     image: 'https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?q=80&w=2833&auto=format&fit=crop',
     difficulty: 'intermediate',
-    timeLimit: 450,
     tags: ['Geography', 'World', 'Travel'],
     questions: [
       {
@@ -614,4 +613,30 @@ const quizzes: Quiz[] = [
       {
         id: 'q4',
         type: 'true-false',
-        text: 'Brawn GP is the only
+        text: 'Brawn GP is the only Formula 1 team to win the Constructors\' Championship in their debut season.',
+        options: [
+          { id: 'a', text: 'True' },
+          { id: 'b', text: 'False' }
+        ],
+        answer: 'a',
+        explanation: 'True. Brawn GP achieved the remarkable feat of winning both the Constructors\' and Drivers\' Championships (with Jenson Button) in 2009, their first and only season in Formula 1 before being purchased by Mercedes.'
+      },
+      {
+        id: 'q5',
+        type: 'multiple-choice',
+        text: 'Which team holds the record for the most consecutive Constructors\' Championship victories?',
+        options: [
+          { id: 'a', text: 'Ferrari (1999-2004)' },
+          { id: 'b', text: 'Red Bull (2010-2013)' },
+          { id: 'c', text: 'Mercedes (2014-2021)' },
+          { id: 'd', text: 'McLaren (1988-1991)' }
+        ],
+        answer: 'c',
+        explanation: 'Mercedes holds the record with 8 consecutive Constructors\' Championships from 2014 to 2021, during the turbo-hybrid era. This surpassed Ferrari\'s previous record of 6 consecutive titles.'
+      }
+    ]
+  }
+];
+
+export default quizzes;
+
