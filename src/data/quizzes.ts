@@ -354,6 +354,7 @@ const quizzes: Quiz[] = [
     description: 'Test your knowledge of countries, capitals, and geographical features.',
     image: 'https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?q=80&w=2833&auto=format&fit=crop',
     difficulty: 'intermediate',
+    timeLimit: 450,
     tags: ['Geography', 'World', 'Travel'],
     questions: [
       {
@@ -635,8 +636,233 @@ const quizzes: Quiz[] = [
         explanation: 'Mercedes holds the record with 8 consecutive Constructors\' Championships from 2014 to 2021, during the turbo-hybrid era. This surpassed Ferrari\'s previous record of 6 consecutive titles.'
       }
     ]
+  },
+  {
+    id: 'f1-legends',
+    title: 'F1 Legends Quiz',
+    description: 'Test your knowledge about the most iconic figures in Formula 1 history.',
+    image: 'https://images.unsplash.com/photo-1541435469116-8ce8ccc4ff85?q=80&w=2787&auto=format&fit=crop',
+    difficulty: 'expert',
+    timeLimit: 540,
+    tags: ['Formula 1', 'Racing', 'History', 'Legends'],
+    questions: [
+      {
+        id: 'q1',
+        type: 'multiple-choice',
+        text: 'Which legendary F1 driver was nicknamed "The Maestro"?',
+        options: [
+          { id: 'a', text: 'Ayrton Senna' },
+          { id: 'b', text: 'Juan Manuel Fangio' },
+          { id: 'c', text: 'Jim Clark' },
+          { id: 'd', text: 'Jackie Stewart' }
+        ],
+        answer: 'b',
+        explanation: 'Juan Manuel Fangio, the five-time world champion from Argentina, was known as "The Maestro" or "El Maestro" due to his extraordinary skill and mastery of different cars and challenging conditions.'
+      },
+      {
+        id: 'q2',
+        type: 'multiple-choice',
+        text: 'Which legendary team principal led Ferrari to their most dominant era in the early 2000s?',
+        image: 'https://images.unsplash.com/photo-1565715140882-4cc2bf2f273c?q=80&w=2787&auto=format&fit=crop',
+        options: [
+          { id: 'a', text: 'Ross Brawn' },
+          { id: 'b', text: 'Jean Todt' },
+          { id: 'c', text: 'Flavio Briatore' },
+          { id: 'd', text: 'Ron Dennis' }
+        ],
+        answer: 'b',
+        explanation: 'Jean Todt was the team principal who led Ferrari during their most dominant period, winning six consecutive constructors\' championships from 1999 to 2004 and five consecutive drivers\' championships with Michael Schumacher from 2000 to 2004.'
+      },
+      {
+        id: 'q3',
+        type: 'true-false',
+        text: 'Niki Lauda returned to Formula 1 racing just six weeks after a near-fatal crash that left him severely burned.',
+        options: [
+          { id: 'a', text: 'True' },
+          { id: 'b', text: 'False' }
+        ],
+        answer: 'a',
+        explanation: 'True. After his horrific crash at the Nürburgring in 1976 that left him with severe burns and damaged lungs, Niki Lauda made an astonishing comeback just 42 days later at the Italian Grand Prix, finishing fourth despite being in enormous pain.'
+      },
+      {
+        id: 'q4',
+        type: 'multiple-choice',
+        text: 'Which legendary F1 designer is credited with introducing ground effect aerodynamics to Formula 1?',
+        options: [
+          { id: 'a', text: 'Adrian Newey' },
+          { id: 'b', text: 'Gordon Murray' },
+          { id: 'c', text: 'Colin Chapman' },
+          { id: 'd', text: 'John Barnard' }
+        ],
+        answer: 'c',
+        explanation: 'Colin Chapman, the founder of Lotus, revolutionized F1 with the introduction of ground effect aerodynamics on the Lotus 78 and perfected on the Lotus 79, which dominated the 1978 season. This innovation changed F1 car design forever.'
+      },
+      {
+        id: 'q5',
+        type: 'multiple-choice',
+        text: 'Which driver is considered the "King of Monaco" for his record number of wins at the circuit?',
+        image: 'https://images.unsplash.com/photo-1589585686795-382e0910eecc?q=80&w=2787&auto=format&fit=crop',
+        options: [
+          { id: 'a', text: 'Michael Schumacher' },
+          { id: 'b', text: 'Lewis Hamilton' },
+          { id: 'c', text: 'Ayrton Senna' },
+          { id: 'd', text: 'Graham Hill' }
+        ],
+        answer: 'c',
+        explanation: 'Ayrton Senna is known as the "King of Monaco" after winning the Monaco Grand Prix a record six times (1987, 1989, 1990, 1991, 1992, and 1993), demonstrating his extraordinary skill on the tight street circuit.'
+      }
+    ]
+  },
+  {
+    id: 'f1-tech-and-rules',
+    title: 'F1 Technology & Regulations Quiz',
+    description: 'Challenge yourself with questions about Formula 1 technology, innovations, and the complex rules of the sport.',
+    image: 'https://images.unsplash.com/photo-1612831455740-a2f6212eeab2?q=80&w=2787&auto=format&fit=crop',
+    difficulty: 'expert',
+    timeLimit: 480,
+    tags: ['Formula 1', 'Technology', 'Regulations', 'Racing'],
+    questions: [
+      {
+        id: 'q1',
+        type: 'multiple-choice',
+        text: 'What major technological change was introduced to Formula 1 in 2014?',
+        options: [
+          { id: 'a', text: 'DRS (Drag Reduction System)' },
+          { id: 'b', text: 'Hybrid power units' },
+          { id: 'c', text: 'Halo safety device' },
+          { id: 'd', text: 'Ground effect aerodynamics' }
+        ],
+        answer: 'b',
+        explanation: 'In 2014, F1 introduced hybrid power units, replacing the previous V8 engines with turbocharged 1.6-liter V6 engines paired with energy recovery systems (ERS), marking a significant shift toward fuel efficiency and sustainable technologies.'
+      },
+      {
+        id: 'q2',
+        type: 'true-false',
+        text: 'Formula 1 cars currently use refueling during pit stops.',
+        options: [
+          { id: 'a', text: 'True' },
+          { id: 'b', text: 'False' }
+        ],
+        answer: 'b',
+        explanation: 'False. Refueling during races was banned in Formula 1 from the 2010 season onwards. Teams must now start the race with all the fuel they intend to use, which has significant implications for strategy and car design.'
+      },
+      {
+        id: 'q3',
+        type: 'multiple-choice',
+        text: 'Which safety device became mandatory in Formula 1 in 2018?',
+        image: 'https://images.unsplash.com/photo-1603968002404-7c2756cd95f5?q=80&w=2880&auto=format&fit=crop',
+        options: [
+          { id: 'a', text: 'HANS device' },
+          { id: 'b', text: 'Halo' },
+          { id: 'c', text: 'Wheel tethers' },
+          { id: 'd', text: 'Biometric gloves' }
+        ],
+        answer: 'b',
+        explanation: 'The Halo, a titanium structure that sits above the cockpit to protect the driver\'s head, became mandatory in 2018. Despite initial criticism about its aesthetics, it has proven its worth by preventing serious injuries in several accidents.'
+      },
+      {
+        id: 'q4',
+        type: 'multiple-choice',
+        text: 'What is the purpose of DRS in Formula 1?',
+        options: [
+          { id: 'a', text: 'Improve brake cooling' },
+          { id: 'b', text: 'Increase downforce in corners' },
+          { id: 'c', text: 'Reduce drag to enable overtaking' },
+          { id: 'd', text: 'Adjust fuel mixture' }
+        ],
+        answer: 'c',
+        explanation: 'DRS (Drag Reduction System) allows drivers to open a flap on the rear wing to reduce aerodynamic drag when within one second of a car ahead in designated zones, increasing straight-line speed to facilitate overtaking.'
+      },
+      {
+        id: 'q5',
+        type: 'multiple-choice',
+        text: 'What is the "parc fermé" rule in Formula 1?',
+        options: [
+          { id: 'a', text: 'A special zone for damaged cars' },
+          { id: 'b', text: 'Restrictions on car modifications after qualifying' },
+          { id: 'c', text: 'The pre-race starting grid procedure' },
+          { id: 'd', text: 'Post-race inspection area' }
+        ],
+        answer: 'b',
+        explanation: 'Parc fermé refers to the strict regulations that prohibit teams from making significant changes to their cars between qualifying and the race. This ensures teams qualify with the same specification they intend to race with.'
+      }
+    ]
+  },
+  {
+    id: 'f1-iconic-rivalries',
+    title: 'F1 Iconic Rivalries Quiz',
+    description: 'Test your knowledge of the most intense and memorable rivalries in Formula 1 history.',
+    image: 'https://images.unsplash.com/photo-1622558162055-ca7d296c0f4a?q=80&w=2787&auto=format&fit=crop',
+    difficulty: 'intermediate',
+    timeLimit: 420,
+    tags: ['Formula 1', 'Racing', 'History', 'Rivalries'],
+    questions: [
+      {
+        id: 'q1',
+        type: 'multiple-choice',
+        text: 'Which two drivers had a famous rivalry during the 1988-1990 seasons while racing for McLaren?',
+        options: [
+          { id: 'a', text: 'Nigel Mansell and Nelson Piquet' },
+          { id: 'b', text: 'Ayrton Senna and Alain Prost' },
+          { id: 'c', text: 'Mika Häkkinen and Michael Schumacher' },
+          { id: 'd', text: 'Damon Hill and Michael Schumacher' }
+        ],
+        answer: 'b',
+        explanation: 'Ayrton Senna and Alain Prost had one of F1\'s most intense rivalries while teammates at McLaren. Their relationship deteriorated dramatically, culminating in controversial collisions at the 1989 and 1990 Japanese Grands Prix that decided the championships.'
+      },
+      {
+        id: 'q2',
+        type: 'multiple-choice',
+        text: 'Which championship battle ended with the two title contenders level on points, with the winner decided by having more second-place finishes?',
+        options: [
+          { id: 'a', text: '1984: Niki Lauda vs. Alain Prost' },
+          { id: 'b', text: '1994: Michael Schumacher vs. Damon Hill' },
+          { id: 'c', text: '2008: Lewis Hamilton vs. Felipe Massa' },
+          { id: 'd', text: '2021: Max Verstappen vs. Lewis Hamilton' }
+        ],
+        answer: 'a',
+        explanation: 'The 1984 championship saw Niki Lauda beat his McLaren teammate Alain Prost by just half a point (75.5 to 75). They had the same number of wins (5 each), but Lauda had more second places, giving him the title in one of the closest championships ever.'
+      },
+      {
+        id: 'q3',
+        type: 'true-false',
+        text: 'The rivalry between James Hunt and Niki Lauda was the subject of the film "Rush" directed by Ron Howard.',
+        options: [
+          { id: 'a', text: 'True' },
+          { id: 'b', text: 'False' }
+        ],
+        answer: 'a',
+        explanation: 'True. The 2013 film "Rush" directed by Ron Howard dramatically portrays the intense rivalry between British playboy James Hunt and methodical Austrian Niki Lauda during the 1976 Formula 1 season.'
+      },
+      {
+        id: 'q4',
+        type: 'multiple-choice',
+        text: 'Which infamous collision between title rivals occurred at the 1997 European Grand Prix at Jerez?',
+        image: 'https://images.unsplash.com/photo-1519345997025-14aba50d7e9c?q=80&w=2866&auto=format&fit=crop',
+        options: [
+          { id: 'a', text: 'Michael Schumacher and Damon Hill' },
+          { id: 'b', text: 'Michael Schumacher and Jacques Villeneuve' },
+          { id: 'c', text: 'Ayrton Senna and Alain Prost' },
+          { id: 'd', text: 'Nigel Mansell and Ayrton Senna' }
+        ],
+        answer: 'b',
+        explanation: 'At the final race of 1997, championship leader Michael Schumacher turned in on Jacques Villeneuve as the Canadian attempted an overtake. Schumacher\'s Ferrari was beached in the gravel while Villeneuve continued to win the championship. Schumacher was later disqualified from the entire championship for this deliberate collision.'
+      },
+      {
+        id: 'q5',
+        type: 'multiple-choice',
+        text: 'Which two drivers famously collided at the 2016 Spanish Grand Prix, leading to both retiring on the first lap?',
+        options: [
+          { id: 'a', text: 'Lewis Hamilton and Nico Rosberg' },
+          { id: 'b', text: 'Sebastian Vettel and Mark Webber' },
+          { id: 'c', text: 'Max Verstappen and Daniel Ricciardo' },
+          { id: 'd', text: 'Fernando Alonso and Lewis Hamilton' }
+        ],
+        answer: 'a',
+        explanation: 'Mercedes teammates Lewis Hamilton and Nico Rosberg collided on the first lap of the 2016 Spanish Grand Prix, taking both out of the race. This was a dramatic moment in their intense championship battle, which Rosberg eventually won before surprisingly retiring from F1.'
+      }
+    ]
   }
 ];
 
 export default quizzes;
-
