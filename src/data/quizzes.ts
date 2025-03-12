@@ -421,7 +421,197 @@ const quizzes: Quiz[] = [
         explanation: 'The first modern Olympic Games were held in Athens, Greece, in 1896, thanks to the efforts of Pierre de Coubertin.'
       }
     ]
-  }
-];
-
-export default quizzes;
+  },
+  {
+    id: 'f1-drivers-championship',
+    title: 'F1 Drivers Championship Quiz',
+    description: 'Test your knowledge of Formula 1 drivers champions throughout the history of the sport.',
+    image: 'https://images.unsplash.com/photo-1541752492-6262f5b2d185?q=80&w=2787&auto=format&fit=crop',
+    difficulty: 'intermediate',
+    timeLimit: 480,
+    tags: ['Formula 1', 'Racing', 'Drivers'],
+    questions: [
+      {
+        id: 'q1',
+        type: 'multiple-choice',
+        text: 'Who holds the record for the most Formula 1 Drivers\' Championship titles?',
+        options: [
+          { id: 'a', text: 'Michael Schumacher' },
+          { id: 'b', text: 'Lewis Hamilton' },
+          { id: 'c', text: 'Juan Manuel Fangio' },
+          { id: 'd', text: 'Sebastian Vettel' }
+        ],
+        answer: 'b',
+        explanation: 'Lewis Hamilton currently holds the record with 7 World Drivers\' Championship titles (2008, 2014, 2015, 2017, 2018, 2019, 2020), tied with Michael Schumacher who also has 7 titles.'
+      },
+      {
+        id: 'q2',
+        type: 'multiple-choice',
+        text: 'Which driver won the first ever Formula 1 World Championship in 1950?',
+        image: 'https://images.unsplash.com/photo-1504816623389-bc622fce87d4?q=80&w=2787&auto=format&fit=crop',
+        options: [
+          { id: 'a', text: 'Juan Manuel Fangio' },
+          { id: 'b', text: 'Alberto Ascari' },
+          { id: 'c', text: 'Giuseppe Farina' },
+          { id: 'd', text: 'Stirling Moss' }
+        ],
+        answer: 'c',
+        explanation: 'Giuseppe "Nino" Farina won the inaugural Formula 1 World Championship in 1950, driving for Alfa Romeo. He won 3 of the 7 championship races that season.'
+      },
+      {
+        id: 'q3',
+        type: 'multiple-choice',
+        text: 'Which driver is known as "The Flying Finn" and won two championships in the 1990s?',
+        options: [
+          { id: 'a', text: 'Kimi Räikkönen' },
+          { id: 'b', text: 'Mika Häkkinen' },
+          { id: 'c', text: 'Valtteri Bottas' },
+          { id: 'd', text: 'Keke Rosberg' }
+        ],
+        answer: 'b',
+        explanation: 'Mika Häkkinen, known as "The Flying Finn," won consecutive World Championships in 1998 and 1999 with McLaren. He was known for his speed and was considered one of Michael Schumacher\'s greatest rivals.'
+      },
+      {
+        id: 'q4',
+        type: 'true-false',
+        text: 'Ayrton Senna won a total of 5 Formula 1 World Championships during his career.',
+        options: [
+          { id: 'a', text: 'True' },
+          { id: 'b', text: 'False' }
+        ],
+        answer: 'b',
+        explanation: 'False. Ayrton Senna won 3 Formula 1 World Championships (1988, 1990, and 1991) during his career with McLaren before his tragic death at Imola in 1994.'
+      },
+      {
+        id: 'q5',
+        type: 'multiple-choice',
+        text: 'Which German driver became the youngest-ever Formula 1 World Champion when he won his first title?',
+        image: 'https://images.unsplash.com/photo-1611024847487-e26177381a3f?q=80&w=2787&auto=format&fit=crop',
+        options: [
+          { id: 'a', text: 'Michael Schumacher' },
+          { id: 'b', text: 'Sebastian Vettel' },
+          { id: 'c', text: 'Nico Rosberg' },
+          { id: 'd', text: 'Nico Hülkenberg' }
+        ],
+        answer: 'b',
+        explanation: 'Sebastian Vettel became the youngest F1 World Champion in 2010 at the age of 23 years and 134 days, driving for Red Bull Racing. He went on to win four consecutive titles from 2010 to 2013.'
+      },
+      {
+        id: 'q6',
+        type: 'multiple-choice',
+        text: 'Which Brazilian driver won three Formula 1 World Championships?',
+        options: [
+          { id: 'a', text: 'Emerson Fittipaldi' },
+          { id: 'b', text: 'Felipe Massa' },
+          { id: 'c', text: 'Rubens Barrichello' },
+          { id: 'd', text: 'Ayrton Senna' }
+        ],
+        answer: 'd',
+        explanation: 'Ayrton Senna was a Brazilian driver who won three Formula 1 World Championships in 1988, 1990, and 1991 with McLaren. He is widely regarded as one of the greatest F1 drivers of all time.'
+      },
+      {
+        id: 'q7',
+        type: 'multiple-choice',
+        text: 'Who was the first British driver to win the Formula 1 World Championship?',
+        options: [
+          { id: 'a', text: 'Stirling Moss' },
+          { id: 'b', text: 'Mike Hawthorn' },
+          { id: 'c', text: 'Jim Clark' },
+          { id: 'd', text: 'Graham Hill' }
+        ],
+        answer: 'b',
+        explanation: 'Mike Hawthorn became the first British driver to win the Formula 1 World Championship in 1958, driving for Ferrari. Sadly, he died in a road accident just months after retiring from the sport.'
+      },
+      {
+        id: 'q8',
+        type: 'multiple-choice',
+        text: 'Which driver won the 2021 Formula 1 World Championship in controversial circumstances at the Abu Dhabi Grand Prix?',
+        image: 'https://images.unsplash.com/photo-1518539204152-33985c562f6c?q=80&w=2787&auto=format&fit=crop',
+        options: [
+          { id: 'a', text: 'Lewis Hamilton' },
+          { id: 'b', text: 'Max Verstappen' },
+          { id: 'c', text: 'Valtteri Bottas' },
+          { id: 'd', text: 'Sergio Perez' }
+        ],
+        answer: 'b',
+        explanation: 'Max Verstappen won the 2021 Formula 1 World Championship after a controversial final lap at the Abu Dhabi Grand Prix, overtaking Lewis Hamilton following a contentious safety car restart decision by race director Michael Masi.'
+      },
+      {
+        id: 'q9',
+        type: 'true-false',
+        text: 'Kimi Räikkönen is the only Finnish driver to have won a Formula 1 World Championship.',
+        options: [
+          { id: 'a', text: 'True' },
+          { id: 'b', text: 'False' }
+        ],
+        answer: 'b',
+        explanation: 'False. Finland has produced three F1 World Champions: Keke Rosberg (1982), Mika Häkkinen (1998, 1999), and Kimi Räikkönen (2007).'
+      },
+      {
+        id: 'q10',
+        type: 'multiple-choice',
+        text: 'Which driver is nicknamed "The Professor" due to his methodical and analytical approach to racing?',
+        options: [
+          { id: 'a', text: 'Niki Lauda' },
+          { id: 'b', text: 'Alain Prost' },
+          { id: 'c', text: 'Jackie Stewart' },
+          { id: 'd', text: 'Nelson Piquet' }
+        ],
+        answer: 'b',
+        explanation: 'Alain Prost was nicknamed "The Professor" for his intellectual approach to racing, focusing on strategy and consistency rather than outright speed. He won four World Championships (1985, 1986, 1989, 1993).'
+      }
+    ]
+  },
+  {
+    id: 'f1-constructors-championship',
+    title: 'F1 Constructors Championship Quiz',
+    description: 'Test your knowledge about Formula 1 teams and their success in the Constructors\' Championship throughout history.',
+    image: 'https://images.unsplash.com/photo-1504639725590-34d0984388bd?q=80&w=2874&auto=format&fit=crop',
+    difficulty: 'expert',
+    timeLimit: 600,
+    tags: ['Formula 1', 'Racing', 'Teams'],
+    questions: [
+      {
+        id: 'q1',
+        type: 'multiple-choice',
+        text: 'Which team has won the most Formula 1 Constructors\' Championships?',
+        image: 'https://images.unsplash.com/photo-1531254722074-95bee98daa73?q=80&w=2874&auto=format&fit=crop',
+        options: [
+          { id: 'a', text: 'Ferrari' },
+          { id: 'b', text: 'McLaren' },
+          { id: 'c', text: 'Mercedes' },
+          { id: 'd', text: 'Red Bull Racing' }
+        ],
+        answer: 'a',
+        explanation: 'Ferrari has won a record 16 Formula 1 Constructors\' Championships, with their first in 1961 and their most recent in 2008. This is significantly more than any other team.'
+      },
+      {
+        id: 'q2',
+        type: 'multiple-choice',
+        text: 'In which year was the Formula 1 Constructors\' Championship first awarded?',
+        options: [
+          { id: 'a', text: '1950' },
+          { id: 'b', text: '1958' },
+          { id: 'c', text: '1963' },
+          { id: 'd', text: '1970' }
+        ],
+        answer: 'b',
+        explanation: 'The Formula 1 Constructors\' Championship was first awarded in 1958, eight years after the Drivers\' Championship began. The first winner was Vanwall, a British racing team.'
+      },
+      {
+        id: 'q3',
+        type: 'multiple-choice',
+        text: 'Which team dominated the Formula 1 Constructors\' Championship from 2014 to 2021, winning eight consecutive titles?',
+        options: [
+          { id: 'a', text: 'Red Bull Racing' },
+          { id: 'b', text: 'Ferrari' },
+          { id: 'c', text: 'Mercedes' },
+          { id: 'd', text: 'McLaren' }
+        ],
+        answer: 'c',
+        explanation: 'Mercedes dominated Formula 1 from 2014 to 2021, winning eight consecutive Constructors\' Championships during the turbo-hybrid era, with drivers Lewis Hamilton, Nico Rosberg, and Valtteri Bottas.'
+      },
+      {
+        id: 'q4',
+        type: 'true-false',
+        text: 'Brawn GP is the only
