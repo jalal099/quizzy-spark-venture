@@ -238,6 +238,189 @@ const quizzes: Quiz[] = [
         explanation: 'Microsoft is a technology company, not a programming language. Python, Java, and C++ are all programming languages.'
       }
     ]
+  },
+  {
+    id: 'history-ancient',
+    title: 'Ancient Civilizations',
+    description: 'Explore the fascinating world of ancient civilizations, from Egypt to Rome.',
+    image: 'https://images.unsplash.com/photo-1608425234257-c60dae959fe7?q=80&w=2787&auto=format&fit=crop',
+    difficulty: 'beginner',
+    timeLimit: 300,
+    tags: ['History', 'Ancient', 'Civilizations'],
+    questions: [
+      {
+        id: 'q1',
+        type: 'multiple-choice',
+        text: 'Which ancient civilization built the Great Pyramids of Giza?',
+        options: [
+          { id: 'a', text: 'Ancient Egyptians' },
+          { id: 'b', text: 'Mesopotamians' },
+          { id: 'c', text: 'Greeks' },
+          { id: 'd', text: 'Romans' }
+        ],
+        answer: 'a',
+        explanation: 'The Great Pyramids were built by the Ancient Egyptians during the Old Kingdom period, around 2686-2181 BCE.'
+      },
+      {
+        id: 'q2',
+        type: 'multiple-choice',
+        text: 'What was the main writing system of ancient Egypt?',
+        options: [
+          { id: 'a', text: 'Cuneiform' },
+          { id: 'b', text: 'Hieroglyphics' },
+          { id: 'c', text: 'Sanskrit' },
+          { id: 'd', text: 'Greek alphabet' }
+        ],
+        answer: 'b',
+        explanation: 'Hieroglyphics was the formal writing system used in Ancient Egypt, consisting of pictographic characters.'
+      }
+    ]
+  },
+  {
+    id: 'tech-programming',
+    title: 'Programming Fundamentals',
+    description: 'Test your knowledge of basic programming concepts and principles.',
+    image: 'https://images.unsplash.com/photo-1461749280684-dccba630e2f6?q=80&w=2787&auto=format&fit=crop',
+    difficulty: 'intermediate',
+    timeLimit: 450,
+    tags: ['Technology', 'Programming', 'Computer Science'],
+    questions: [
+      {
+        id: 'q1',
+        type: 'multiple-choice',
+        text: 'What is the time complexity of binary search?',
+        options: [
+          { id: 'a', text: 'O(n)' },
+          { id: 'b', text: 'O(log n)' },
+          { id: 'c', text: 'O(n²)' },
+          { id: 'd', text: 'O(1)' }
+        ],
+        answer: 'b',
+        explanation: 'Binary search has a time complexity of O(log n) as it halves the search space in each iteration.'
+      },
+      {
+        id: 'q2',
+        type: 'multiple-choice',
+        text: 'Which data structure operates on the LIFO principle?',
+        options: [
+          { id: 'a', text: 'Queue' },
+          { id: 'b', text: 'Stack' },
+          { id: 'c', text: 'Tree' },
+          { id: 'd', text: 'Graph' }
+        ],
+        answer: 'b',
+        explanation: 'A Stack operates on Last-In-First-Out (LIFO) principle, where the last element added is the first one to be removed.'
+      }
+    ]
+  },
+  {
+    id: 'science-space',
+    title: 'Space Exploration',
+    description: 'Journey through the cosmos with questions about space exploration and astronomy.',
+    image: 'https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?q=80&w=2872&auto=format&fit=crop',
+    difficulty: 'expert',
+    timeLimit: 600,
+    tags: ['Science', 'Space', 'Astronomy'],
+    questions: [
+      {
+        id: 'q1',
+        type: 'multiple-choice',
+        text: 'Which spacecraft was the first to land humans on the Moon?',
+        options: [
+          { id: 'a', text: 'Apollo 8' },
+          { id: 'b', text: 'Apollo 11' },
+          { id: 'c', text: 'Gemini 4' },
+          { id: 'd', text: 'Soyuz 1' }
+        ],
+        answer: 'b',
+        explanation: 'Apollo 11 was the first spacecraft to land humans on the Moon on July 20, 1969, with astronauts Neil Armstrong and Buzz Aldrin.'
+      },
+      {
+        id: 'q2',
+        type: 'true-false',
+        text: 'Mars has two moons named Phobos and Deimos.',
+        options: [
+          { id: 'a', text: 'True' },
+          { id: 'b', text: 'False' }
+        ],
+        answer: 'a',
+        explanation: 'Mars indeed has two moons: Phobos and Deimos, which were discovered by American astronomer Asaph Hall in 1877.'
+      }
+    ]
+  },
+  {
+    id: 'geography-world',
+    title: 'World Geography Challenge',
+    description: 'Test your knowledge of countries, capitals, and geographical features.',
+    image: 'https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?q=80&w=2833&auto=format&fit=crop',
+    difficulty: 'intermediate',
+    timeLimit: 450,
+    tags: ['Geography', 'World', 'Travel'],
+    questions: [
+      {
+        id: 'q1',
+        type: 'multiple-choice',
+        text: 'Which country is home to the highest mountain peak, Mount Everest?',
+        options: [
+          { id: 'a', text: 'India' },
+          { id: 'b', text: 'China' },
+          { id: 'c', text: 'Nepal' },
+          { id: 'd', text: 'Bhutan' }
+        ],
+        answer: 'c',
+        explanation: 'Mount Everest is located in Nepal, in the Mahalangur Himal sub-range of the Himalayas.'
+      },
+      {
+        id: 'q2',
+        type: 'multiple-choice',
+        text: 'Which is the largest desert in the world?',
+        options: [
+          { id: 'a', text: 'Sahara Desert' },
+          { id: 'b', text: 'Antarctic Desert' },
+          { id: 'c', text: 'Arctic Desert' },
+          { id: 'd', text: 'Gobi Desert' }
+        ],
+        answer: 'b',
+        explanation: 'The Antarctic Desert is the largest desert in the world, covering an area of about 5.5 million square miles.'
+      }
+    ]
+  },
+  {
+    id: 'sports-olympics',
+    title: 'Olympic Games History',
+    description: 'Challenge yourself with questions about the Olympic Games through history.',
+    image: 'https://images.unsplash.com/photo-1569517282132-25d22f4573e6?q=80&w=2940&auto=format&fit=crop',
+    difficulty: 'expert',
+    timeLimit: 500,
+    tags: ['Sports', 'Olympics', 'History'],
+    questions: [
+      {
+        id: 'q1',
+        type: 'multiple-choice',
+        text: 'Which ancient Greek city was the birthplace of the Olympic Games?',
+        options: [
+          { id: 'a', text: 'Athens' },
+          { id: 'b', text: 'Sparta' },
+          { id: 'c', text: 'Olympia' },
+          { id: 'd', text: 'Delphi' }
+        ],
+        answer: 'c',
+        explanation: 'The Olympic Games originated in Olympia, Greece, where they were held every four years from the 8th century BC to the 4th century AD.'
+      },
+      {
+        id: 'q2',
+        type: 'multiple-choice',
+        text: 'When were the first modern Olympic Games held?',
+        options: [
+          { id: 'a', text: '1886' },
+          { id: 'b', text: '1896' },
+          { id: 'c', text: '1900' },
+          { id: 'd', text: '1904' }
+        ],
+        answer: 'b',
+        explanation: 'The first modern Olympic Games were held in Athens, Greece, in 1896, thanks to the efforts of Pierre de Coubertin.'
+      }
+    ]
   }
 ];
 
