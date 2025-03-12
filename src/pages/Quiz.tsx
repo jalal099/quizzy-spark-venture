@@ -1,10 +1,9 @@
-
 import { useState, useEffect } from 'react';
 import { useParams, useNavigate } from 'react-router-dom';
 import Header from '../components/Header';
 import Footer from '../components/Footer';
 import QuizQuestion from '../components/QuizQuestion';
-import quizzes, { Quiz } from '../data/quizzes';
+import quizzes, { type Quiz } from '../data/quizzes';
 
 const Quiz = () => {
   const { quizId } = useParams<{ quizId: string }>();

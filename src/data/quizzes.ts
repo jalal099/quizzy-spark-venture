@@ -1,4 +1,3 @@
-
 export interface Option {
   id: string;
   text: string;
@@ -31,74 +30,127 @@ const quizzes: Quiz[] = [
     title: '2025 F1 Circuits Quiz',
     description: 'Test your knowledge about the upcoming 2025 Formula 1 circuits and their characteristics.',
     image: 'https://images.unsplash.com/photo-1567502669551-8d73f50a874f?q=80&w=2787&auto=format&fit=crop',
-    difficulty: 'intermediate',
-    timeLimit: 300,
-    tags: ['Formula 1', 'Racing', 'Sports'],
+    difficulty: 'expert',
+    timeLimit: 600,
+    tags: ['Formula 1', 'Racing', 'Circuits'],
     questions: [
       {
         id: 'q1',
         type: 'multiple-choice',
-        text: 'Which circuit hosts the Monaco Grand Prix?',
+        text: 'This iconic circuit features a tunnel section and is considered one of the most challenging street circuits. Which track is it?',
         image: 'https://images.unsplash.com/photo-1568834471767-314f4f7b28f1?q=80&w=2787&auto=format&fit=crop',
         options: [
           { id: 'a', text: 'Circuit de Monaco' },
-          { id: 'b', text: 'Silverstone' },
-          { id: 'c', text: 'Yas Marina Circuit' },
-          { id: 'd', text: 'Red Bull Ring' }
+          { id: 'b', text: 'Marina Bay Street Circuit' },
+          { id: 'c', text: 'Baku City Circuit' },
+          { id: 'd', text: 'Jeddah Corniche Circuit' }
         ],
         answer: 'a',
-        explanation: 'The Circuit de Monaco is a street circuit laid out on the city streets of Monte Carlo and La Condamine around the harbor of the principality of Monaco.'
+        explanation: 'The Circuit de Monaco is famous for its tunnel section after the harbor chicane. The tunnel is one of the fastest sections of the track, where cars emerge from darkness into bright sunlight at the Nouvelle Chicane.'
       },
       {
         id: 'q2',
         type: 'multiple-choice',
-        text: 'Which of these tracks is known for its high-speed nature and long straights?',
+        text: 'Known as the "Temple of Speed", this circuit has the highest average speed of any F1 track. Which is it?',
+        image: 'https://images.unsplash.com/photo-1504816623389-bc622fce87d4?q=80&w=2787&auto=format&fit=crop',
         options: [
-          { id: 'a', text: 'Monaco' },
-          { id: 'b', text: 'Singapore' },
-          { id: 'c', text: 'Monza' },
-          { id: 'd', text: 'Hungary' }
+          { id: 'a', text: 'Silverstone' },
+          { id: 'b', text: 'Spa-Francorchamps' },
+          { id: 'c', text: 'Autodromo Nazionale Monza' },
+          { id: 'd', text: 'Red Bull Ring' }
         ],
         answer: 'c',
-        explanation: 'Monza, often called the "Temple of Speed," is known for its long straights and high-speed nature, requiring minimum downforce and maximum power.'
+        explanation: 'Monza, nicknamed the "Temple of Speed", consistently produces the highest average speeds in F1 due to its long straights and fast corners. The circuit features minimal downforce setups and maximum power requirements.'
       },
       {
         id: 'q3',
         type: 'true-false',
-        text: 'The Brazilian Grand Prix is held at Interlagos Circuit.',
+        text: 'The Spa-Francorchamps circuit in Belgium was originally over 14km long when it first hosted F1 races.',
         options: [
           { id: 'a', text: 'True' },
           { id: 'b', text: 'False' }
         ],
         answer: 'a',
-        explanation: 'The Brazilian Grand Prix is indeed held at the Interlagos Circuit, officially named Autódromo José Carlos Pace.'
+        explanation: 'The original Spa circuit was indeed 14.1km long and used public roads through the Ardennes forest. It was shortened to its current 7km layout in 1979 for safety reasons, while retaining iconic features like Eau Rouge.'
       },
       {
         id: 'q4',
         type: 'multiple-choice',
-        text: 'Which F1 circuit is located in the Netherlands?',
+        text: 'What unique feature does the Yas Marina Circuit in Abu Dhabi have?',
+        image: 'https://images.unsplash.com/photo-1670397336811-d140e89eda11?q=80&w=2787&auto=format&fit=crop',
         options: [
-          { id: 'a', text: 'Spa-Francorchamps' },
-          { id: 'b', text: 'Circuit Zandvoort' },
-          { id: 'c', text: 'Nürburgring' },
-          { id: 'd', text: 'Hockenheimring' }
+          { id: 'a', text: 'Underground pitlane' },
+          { id: 'b', text: 'Hotel straddling the track' },
+          { id: 'c', text: 'Track passing under a waterfall' },
+          { id: 'd', text: 'Floating grandstand' }
         ],
         answer: 'b',
-        explanation: 'Circuit Zandvoort is located in the Netherlands and returned to the F1 calendar in 2021 after a long absence.'
+        explanation: 'The Yas Marina Circuit features the iconic Yas Viceroy Hotel which straddles the track. The building\'s LED facade changes colors and creates stunning visual effects during night races.'
       },
       {
         id: 'q5',
         type: 'multiple-choice',
-        text: 'Which circuit features the famous "Eau Rouge" corner?',
+        text: 'Which famous corner sequence at Suzuka Circuit forms a figure-eight layout?',
+        image: 'https://images.unsplash.com/photo-1541277205782-767883f835fd?q=80&w=2787&auto=format&fit=crop',
+        options: [
+          { id: 'a', text: '130R' },
+          { id: 'b', text: 'Spoon Curve' },
+          { id: 'c', text: 'Degner Curve' },
+          { id: 'd', text: 'S Curves' }
+        ],
+        answer: 'd',
+        explanation: 'The S Curves (or "Esses") at Suzuka create the track\'s unique figure-eight layout, with the track passing over itself. This makes Suzuka the only F1 circuit with such a configuration.'
+      }
+    ]
+  },
+  {
+    id: 'track-spotting',
+    title: 'F1 Track Spotting Challenge',
+    description: 'Can you identify these famous Formula 1 circuits from their distinctive features and aerial views?',
+    image: 'https://images.unsplash.com/photo-1515816052701-a29e7580e544?q=80&w=2787&auto=format&fit=crop',
+    difficulty: 'expert',
+    timeLimit: 450,
+    tags: ['Formula 1', 'Circuits', 'Geography'],
+    questions: [
+      {
+        id: 'q1',
+        type: 'multiple-choice',
+        text: 'This track section, considered one of F1\'s most challenging, features a steep uphill climb followed by a blind crest. Which circuit is it from?',
         image: 'https://images.unsplash.com/photo-1617645752028-15f5172c6819?q=80&w=2914&auto=format&fit=crop',
         options: [
-          { id: 'a', text: 'Silverstone' },
-          { id: 'b', text: 'Spa-Francorchamps' },
-          { id: 'c', text: 'Suzuka' },
-          { id: 'd', text: 'Monaco' }
+          { id: 'a', text: 'Silverstone (Maggots-Becketts)' },
+          { id: 'b', text: 'Spa-Francorchamps (Eau Rouge-Raidillon)' },
+          { id: 'c', text: 'Suzuka (130R)' },
+          { id: 'd', text: 'Interlagos (Senna S)' }
         ],
         answer: 'b',
-        explanation: 'Eau Rouge is a famous uphill, fast, sweeping corner at the Circuit de Spa-Francorchamps in Belgium.'
+        explanation: 'This is the famous Eau Rouge-Raidillon complex at Spa-Francorchamps. The sequence involves a 40-meter elevation change as cars climb uphill through fast, sweeping corners with compression forces up to 4G.'
+      },
+      {
+        id: 'q2',
+        type: 'multiple-choice',
+        text: 'Famous for its banking and seaside location, which historic circuit returned to F1 in 2021 after a long absence?',
+        options: [
+          { id: 'a', text: 'Imola' },
+          { id: 'b', text: 'Paul Ricard' },
+          { id: 'c', text: 'Zandvoort' },
+          { id: 'd', text: 'Portimão' }
+        ],
+        answer: 'c',
+        explanation: 'Circuit Zandvoort in the Netherlands features unique banked corners, including the famous Tarzan corner and the newly renovated final corner with 18-degree banking, making it steeper than Indianapolis.'
+      },
+      {
+        id: 'q3',
+        type: 'multiple-choice',
+        text: 'Which circuit\'s main straight runs through what was once the Olympic Stadium?',
+        options: [
+          { id: 'a', text: 'Monza' },
+          { id: 'b', text: 'Mexico City' },
+          { id: 'c', text: 'Barcelona' },
+          { id: 'd', text: 'Albert Park' }
+        ],
+        answer: 'b',
+        explanation: 'The Autódromo Hermanos Rodríguez in Mexico City features a unique section where cars pass through the Foro Sol stadium, which was originally built for the 1968 Olympics and now serves as a baseball stadium.'
       }
     ]
   },
